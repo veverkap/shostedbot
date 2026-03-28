@@ -1,0 +1,43 @@
+Top 10 posts in markdown format:
+
+1. [Free 750-page guide to self-hosting production apps - NO AI SLOP](https://reddit.com/r/selfhosted/comments/1s51bg1/free_750page_guide_to_selfhosting_production_apps/)
+   - u/kocyigityunus | 1862 pts | 168 comments | 11:22 UTC
+
+2. [Hello selfhoster - I’d like to officially introduce Homelable, a simple tool for visualizing your home lab](https://reddit.com/r/selfhosted/comments/1s50zrg/hello_selfhoster_id_like_to_officially_introduce/)
+   - u/Pouzor | 933 pts | 96 comments | 11:05 UTC
+   - GitHub: https://github.com/Pouzor/homelable
+
+3. [NOMAD | self-hosted trip planner with real-time collaboration, interactive maps, budgets, packing lists, and more](https://reddit.com/r/selfhosted/comments/1s4w5wx/nomad_selfhosted_trip_planner_with_realtime/)
+   - u/Maximum_Ad4339 | 614 pts | 152 comments | 06:12 UTC
+   - GitHub: https://github.com/mauriceboe/NOMAD**
+   - GitHub: https://github.com/mauriceboe/NOMAD
+
+4. [Rangarr: A Security-Hardened, SysAdmin-Built Replacement for Huntarr](https://reddit.com/r/selfhosted/comments/1s5hlek/rangarr_a_securityhardened_sysadminbuilt/)
+   - u/JudoChinX | 225 pts | 82 comments | 21:42 UTC
+   - GitHub: https://github.com/JudoChinX/rangarr
+
+5. [What’s your plan for your self-hosted data if you die? I guess I didn't have one](https://reddit.com/r/selfhosted/comments/1s5ko9d/whats_your_plan_for_your_selfhosted_data_if_you/)
+   - u/FractalLock | 160 pts | 51 comments | 23:45 UTC
+
+6. [I built Meerkat, a CRM for the personal life](https://reddit.com/r/selfhosted/comments/1s5di3t/i_built_meerkat_a_crm_for_the_personal_life/)
+   - u/LeMeerkatNoir | 104 pts | 27 comments | 19:07 UTC
+   - GitHub: https://github.com/fbuchner/meerkat-crm
+
+7. [I redesigned Calibre-Web (Update)](https://reddit.com/r/selfhosted/comments/1s5d6o0/i_redesigned_calibreweb_update/)
+   - u/taste_fart | 79 pts | 43 comments | 18:56 UTC
+   - GitHub: https://github.com/dannycandle/bookbag
+
+8. [Scrumboy: a Self-Hosted Trello-style alternative for small teams + solo Devs](https://reddit.com/r/selfhosted/comments/1s5kfw3/scrumboy_a_selfhosted_trellostyle_alternative_for/)
+   - u/wabbitfur | 45 pts | 19 comments | 23:36 UTC
+   - GitHub: https://github.com/markrai/scrumboy
+
+9. [Transmute - File Converter](https://reddit.com/r/selfhosted/comments/1s5ly5b/transmute_file_converter/)
+   - u/ChaseDak | 44 pts | 25 comments | 00:41 UTC
+   - GitHub: https://github.com/C4illin/ConvertX
+   - GitHub: https://github.com/VERT-sh/VERT
+   - GitHub: https://github.com/transmute-app/openapi-specifications/blob/main/openapi.json
+   - GitHub: https://github.com/transmute-app/transmute
+
+10. [My custom open rack design built with CAD and fabricated with a third party](https://reddit.com/r/selfhosted/comments/1s579fa/my_custom_open_rack_design_built_with_cad_and/)
+   - u/nwcs_sh | 20 pts | 6 comments | 15:25 UTC
+
